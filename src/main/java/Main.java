@@ -12,7 +12,7 @@ public class Main {
                 if(s.equals("exit")){
                     break;
                 }
-                System.out.println(s + ": command not found");
+                System.err.println(s + ": command not found");
                 System.out.print("$ ");
                
             }

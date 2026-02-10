@@ -14,14 +14,9 @@ public class Main {
                 }
                 if(s.isEmpty()) continue;
                String[] cmF = s.split("\\s+",2);
+                
                if(cmF[0].equals("type")){
-                    if(cmF[1].equals("echo")){
-                        System.out.println(cmF[1]+" is a shell builtin");
-                    }
-                    else if(cmF[1].equals("type")){
-                        System.out.println(cmF[1]+" is a shell builtin");
-                    }
-                    else if(cmF[1].equals("exit")){
+                    if(cmF[1].equals("exit") || cmF[1].equals("echo") || cmF[1].equals("type")){
                         System.out.println(cmF[1]+" is a shell builtin");
                     }
                     else{

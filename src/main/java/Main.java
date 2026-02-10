@@ -9,10 +9,12 @@ public class Main {
             String s;
             while (true) {
                  s=reader.readLine();
-                if(s.equals("exit")){
+                 if(s.equals("exit")){
                     break;
                 }
-                System.err.println(s + ": command not found");
+                if(s.startsWith("echo")){
+                    System.out.println(s.substring(5));
+                }
                 System.out.print("$ ");
                
             }

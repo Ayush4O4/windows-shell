@@ -28,6 +28,9 @@ public class Main {
                         System.out.println(cmF[1]+": not found");
                     }
                }
+               else if(cmF[0].equals("echo")){
+                   System.out.println(cmF[1]);
+               }
                else{
                 System.out.println(s+": not found");
                }

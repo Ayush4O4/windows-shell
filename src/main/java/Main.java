@@ -16,13 +16,13 @@ public class Main {
                String[] cmF = s.split("\\s+",2);
                if(cmF[0].equals("type")){
                     if(cmF[1].equals("echo")){
-                        System.out.println(cmF[1]+" is a shell bulletin");
+                        System.out.println(cmF[1]+" is a shell builtin");
                     }
                     else if(cmF[1].equals("type")){
-                        System.out.println(cmF[1]+" is a shell bulletin");
+                        System.out.println(cmF[1]+" is a shell builtin");
                     }
                     else if(cmF[1].equals("exit")){
-                        System.out.println(cmF[1]+" is a shell bulletin");
+                        System.out.println(cmF[1]+" is a shell builtin");
                     }
                     else{
                         System.out.println(cmF[1]+": not found");
